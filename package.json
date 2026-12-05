@@ -59,7 +59,7 @@
     "bgutils-js": "^4.0.3",
     "dompurify": "^3.4.17",
     "electron-context-menu": "^5.1.0",
-    "googlevideo": "^5.0.1",
+    "googlevideo": "^5.1.0",
     "marked": "^18.1.3",
     "motion": "14.11.0",
     "process": "^0.11.10",
